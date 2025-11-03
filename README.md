@@ -22,3 +22,10 @@ Place the target `burpsuite` JAR (e.g., `burpsuite_pro_*.jar`) in the same direc
 
 ```bash
 java -javaagent:R3D40LPRUB.jar -jar R3D40LPRUB.jar
+```
+
+---
+
+## References
+* https://bbs.kanxue.com/thread-273274.htm
+* http://scz.617.cn:8/misc/201910151519.txt
